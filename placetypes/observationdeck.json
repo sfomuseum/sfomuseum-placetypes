@@ -1,0 +1,10 @@
+{
+     "sfomuseum:role": "common",
+     "sfomuseum:name": "observationdeck",
+     "sfomuseum:label": "Observation Deck",
+     "sfomuseum:parent": ["boardingarea", "commonarea", "terminal"],
+     "sfomuseum:concordances": {
+       "wof:placetype": "arcade"
+     },
+     "sfomuseum:id": 2064696249
+   }
