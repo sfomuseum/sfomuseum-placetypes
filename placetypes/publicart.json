@@ -2,7 +2,7 @@
     "sfomuseum:role": "common", 
     "sfomuseum:name": "publicart",
     "sfomuseum:label": "Public Art",
-    "sfomuseum:parent": [ "boardingarea", "commonarea", "terminal", "airport" ], 
+	"sfomuseum:parent": ["observationdeck", "boardingarea", "commonarea", "terminal", "airport"]
     "sfomuseum:concordances": {
 	"wof:placetype": "venue"
     }, 
