@@ -1,0 +1,10 @@
+{
+    "sfomuseum:role": "common", 
+    "sfomuseum:name": "runway",
+    "sfomuseum:label": "Runway",
+    "sfomuseum:parent": [ "airport", "campus" ],
+    "sfomuseum:concordances": {
+	"wof:placetype": "custom"
+    }, 
+    "sfomuseum:id": 2064696295
+}

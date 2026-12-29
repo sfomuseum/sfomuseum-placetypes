@@ -2,7 +2,7 @@
     "sfomuseum:role": "common", 
     "sfomuseum:name": "museum",
     "sfomuseum:label": "Museum",
-    "sfomuseum:parent": [ "microhood", "macrohood", "airport", "campus", "locality", "localadmin" ], 
+    "sfomuseum:parent": [ "microhood", "macrohood", "airport", "campus", "locality", "localadmin", "terminal", "commonarea" ], 
     "sfomuseum:concordances": {
 	"wof:placetype": "venue"
     }, 

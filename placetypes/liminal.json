@@ -1,0 +1,10 @@
+{
+    "sfomuseum:role": "common_optional", 
+    "sfomuseum:name": "liminal",
+    "sfomuseum:label": "Undetermined location",
+    "sfomuseum:parent": [ "airport", "campus" ], 
+    "sfomuseum:id": 2064696301,
+    "sfomuseum:concordances": {
+	"wof:placetype": "custom"
+    }    
+}

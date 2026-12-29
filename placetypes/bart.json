@@ -1,0 +1,10 @@
+{
+    "sfomuseum:role": "common_optional", 
+    "sfomuseum:name": "bart",
+    "sfomuseum:label": "BART Station",
+    "sfomuseum:parent": [ "airport", "campus", "terminal" ], 
+    "sfomuseum:id": 2064696299,
+    "sfomuseum:concordances": {
+	"wof:placetype": "venue"
+    }    
+}

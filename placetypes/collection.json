@@ -1,0 +1,10 @@
+{
+    "sfomuseum:role": "common_optional", 
+    "sfomuseum:name": "collection",
+    "sfomuseum:label": "SFO Museum Collection",
+    "sfomuseum:parent": [ "airport", "campus" ], 
+    "sfomuseum:id": 2064696307,
+    "sfomuseum:concordances": {
+	"wof:placetype": "custom"
+    }    
+}
