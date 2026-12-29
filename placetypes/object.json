@@ -1,0 +1,10 @@
+{
+    "sfomuseum:role": "common", 
+    "sfomuseum:name": "object",
+    "sfomuseum:label": "Object",
+    "sfomuseum:parent": [ "exhibition", "collection", "custom" ], 
+    "sfomuseum:id": 2064696321,
+    "sfomuseum:concordances": {
+	"wof:placetype": "custom"
+    }    
+}

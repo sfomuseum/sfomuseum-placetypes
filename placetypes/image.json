@@ -1,0 +1,10 @@
+{
+    "sfomuseum:role": "common", 
+    "sfomuseum:name": "image",
+    "sfomuseum:label": "Image",
+    "sfomuseum:parent": [ "object", "exhibition", "publicart", "custom" ], 
+    "sfomuseum:id": 2064696319,
+    "sfomuseum:concordances": {
+	"wof:placetype": "custom"
+    }    
+}
