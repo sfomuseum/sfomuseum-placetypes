@@ -1,0 +1,10 @@
+{
+    "sfomuseum:role": "optional", 
+    "sfomuseum:name": "audio",
+    "sfomuseum:label": "Audio file",
+    "sfomuseum:parent": [ "object", "custom" ], 
+    "sfomuseum:id": 2064696325,
+    "sfomuseum:concordances": {
+	"wof:placetype": "custom"
+    }    
+}

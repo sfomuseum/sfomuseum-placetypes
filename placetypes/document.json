@@ -1,0 +1,10 @@
+{
+    "sfomuseum:role": "optional", 
+    "sfomuseum:name": "document",
+    "sfomuseum:label": "Document",
+    "sfomuseum:parent": [ "object", "custom" ], 
+    "sfomuseum:id": 2064696323,
+    "sfomuseum:concordances": {
+	"wof:placetype": "custom"
+    }    
+}
